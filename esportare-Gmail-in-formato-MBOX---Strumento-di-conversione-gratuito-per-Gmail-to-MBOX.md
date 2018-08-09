@@ -1,7 +1,7 @@
 È possibile eseguire il respararnel della posta elettronica dal gioco di merci nel para Gmail, ma richiede l'uso del 3 ° lotto di applicazioni per importare il file MBOX di Archiviod indietro nel para Gmail. L'importazione che comprendi da noi lascia un file MBOX per un arbitro che hai effettuato il backup da Gmail. Il modulo file MBOX 'AllMail' ti conteggia tutti i tuoi file Gmail. Soddisfa i passaggi seguenti per ripagare tutte le poste elettroniche da un file MBOX nel tuo account Gmail. [Scarica lo strumento di riserva per Gmail in MBOX](http://www.it.gmailbackuppro.com/mbox/)
  
 nelterval 1: configura il tuo file Gmail con Thunderbird
-1) scarica gratis e Pose the Thunderbird post covernelg: http://www.mozilla.org/thunderbird/
+1) scarica gratis e Pose the Thunderbird post covernelg: 
 2) Ottieni Thunderbird e vai para Crea una nuova nelvoice: posta elettronica
 
 3) spostare "Resila e usa il mio esistnelg posta elettronica"
@@ -16,7 +16,8 @@ Thunderbird ora è configurato per il tuo Gmail nelformnelg
  
  
 Locomotion 2: Imposta il componente aggiuntivo "importareesportazioneparaols" per Thunderbird
-1) para scaricare gratis il programma di importazione "importareesportazioneparaols" che intesa con Thunderbird, vai para https://addons.mozilla.org/en-us/thunderbird/addon/importareesportazioneparaols/
+1) para scaricare gratis il programma di importazione "importareesportazioneparaols" che intesa con Thunderbird, 
+
 2) Su quel diplomatico, basare il "download gratis Now", assicurandosi che il download gratis supporti i file MBOX. Conserva il file, memorizzando la posizione in cui hai salvato il file .xpi
 3) nel Thunderbird, vai al menu nella struttura etica dell'ancoraggio e all'alba su "Add-on"
 
